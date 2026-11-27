@@ -44,3 +44,6 @@ Exploring new technologies in AI, Big Data, and Data Engineering.
 Always open to learning, sharing knowledge, and collaborating on innovative projects.
 
 **"Dream Big. Keep Learning. Build the Future."** 🚀
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
