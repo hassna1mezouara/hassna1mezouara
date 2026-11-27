@@ -19,12 +19,16 @@ I enjoy learning new technologies, exploring innovative ideas, and building inte
 - **Databases:** MySQL, MongoDB
 - **Tools:** Git, GitHub, Selenium, Pytest
 
+---
+
 ### 💻 Featured Projects
 
 - 🏥 **SmartCare AI:** Intelligent platform for elderly monitoring and anomaly detection.
 - 👓 **Smart Eye Glasses:** AI-powered assistance for visually impaired people.
 - 🌱 **Smart Scarecrow:** Smart agricultural system using computer vision.
 - 🤖 **Line Following Robot:** Autonomous robot based on Arduino.
+
+---
 
 ### 🎯 Areas of Interest
 
@@ -35,15 +39,30 @@ I enjoy learning new technologies, exploring innovative ideas, and building inte
 - Computer Vision
 - Intelligent Systems
 
+---
+
 ### 🌱 Currently Learning
 
 Exploring new technologies in AI, Big Data, and Data Engineering.
+
+---
+
+### 📊 GitHub Statistics
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=hassna1mezouara&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hassna1mezouara&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=hassna1mezouara&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
 
 ### 📫 Let's Connect!
 
 Always open to learning, sharing knowledge, and collaborating on innovative projects.
 
 **"Dream Big. Keep Learning. Build the Future."** 🚀
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
